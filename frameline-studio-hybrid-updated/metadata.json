@@ -1,0 +1,6 @@
+{
+  "name": "FrameLine",
+  "description": "Turn any script into a 1-minute narrated motion video with AI voiceover, animated vector scenes, synced captions, and instant MP4 download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
